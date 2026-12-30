@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Menu shown in block, inline and inline-block styles">
+    <meta name="keywords" content="HTML, CSS, display property, menu">
+    <meta name="author" content="Mohd Arsh">
+    <title>Website Menu Styles</title>
+    <style>
+        body {
+            font-family: Arial;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .main {
+            border: 1px solid gray;
+            padding: 20px;
+        }
+
+        .box1 {
+            border: 2px solid gray;
+            background-color: #eeeeff;
+            margin: 15px;
+            padding: 10px;
+        }
+
+        .box2 {
+            border: 2px solid gray;
+            background-color: #eeffee;
+            margin: 15px;
+            padding: 10px;
+        }
+
+        .box3 {
+            border: 2px solid gray;
+            background-color: #ffeeee;
+            margin: 15px;
+            padding: 10px;
+        }
+
+        span {
+            width: 120px;
+            height: 25px;
+            padding: 10px;
+            background-color: #283593;
+            color: white;
+        }
+
+        .box1 span {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .box2 span {
+            display: inline;
+        }
+
+        .box3 span {
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main">
+        <h1>Website Menu Styles</h1>
+
+        <div class="box1">
+            <h4>display: block</h4>
+            <span>Home</span>
+            <span>About</span>
+            <span>Contact</span>
+            <p>Menu items appear one below another.</p>
+        </div>
+
+        <div class="box2">
+            <h4>display: inline</h4>
+            <span>Home</span>
+            <span>About</span>
+            <span>Contact</span>
+            <p>Items sit in one line. Width and height are ignored.</p>
+        </div>
+
+        <div class="box3">
+            <h4>display: inline-block</h4>
+            <span>Home</span>
+            <span>About</span>
+            <span>Contact</span>
+            <p>Items sit in one line with equal size.</p>
+        </div>
+    </div>
+
+</body>
+</html>
